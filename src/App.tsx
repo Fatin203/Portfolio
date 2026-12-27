@@ -405,7 +405,7 @@ export default function App() {
           <div className="hero-portrait-col">
             <div className="portrait-frame">
               <img src={PROFILE.portrait} alt="Fatin Ishtihad" />
-              <span className="portrait-tag">DHAKA · SCM &amp; ANALYTICS</span>
+              <span className="portrait-tag">DHAKA · SCM &amp; DATA ANALYTICS</span>
             </div>
           </div>
         </div>
